@@ -34,6 +34,10 @@ Output: `WorkFolder/dist/Kstor-2.62-Portable-Isolated/` and the corresponding
 ZIP archive. Build outputs are not committed; distribute them as release
 assets instead.
 
+Files with the `.pdb` extension contain debugging symbols. They are not
+required to run Kstor and can be deleted from the portable folder; without them,
+debuggers have less information when diagnosing crashes.
+
 The script verifies assembly identity, mutex/IPC identifiers, the single-instance
 default, both icons, portable configuration, cryptographic self-tests and an
 encrypted KDBX save/open round trip. It does not verify interactive GUI behavior.
