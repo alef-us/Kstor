@@ -42,6 +42,11 @@ The script verifies assembly identity, mutex/IPC identifiers, the single-instanc
 default, both icons, portable configuration, cryptographic self-tests and an
 encrypted KDBX save/open round trip. It does not verify interactive GUI behavior.
 
+## Releases
+
+- [Kstor 2.62 release notes](Releases/v2.62-kstor.md)
+- [Download Kstor 2.62 for Windows](https://github.com/alef-us/Kstor/releases/tag/v2.62-kstor)
+
 ## License
 
 KeePass is copyright Dominik Reichl and contributors and is licensed under
